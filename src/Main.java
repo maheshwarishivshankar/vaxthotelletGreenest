@@ -44,7 +44,7 @@ public class Main {
                 continue;
             }
 
-           // Plant plantFound = plants.get(input.toLowerCase());//Använder jag HashMap
+           // Plant plantFound = plants.get(input.toLowerCase());       //Använder jag HashMap
 
             double liquidAmount = plantFound.calculateAmount();  //Använder polymorphism
             LiquidType liquidType = plantFound.getLiquidType();
@@ -55,16 +55,18 @@ public class Main {
         }
     }
 
+
     public static void printSeparator() {
         System.out.println("---------------------------------------------------");
     }
+
 
     public static String selectMenu() {
 
 
         while (true) {
-            // visa menyn på dialog ruta.
 
+            // visa menyn på dialog ruta.
             try {
 
                 String input = JOptionPane.showInputDialog(null,
@@ -79,10 +81,9 @@ public class Main {
                                 "\n Which plant would you want to water?" +
                                 "\n  Enter a plant name: ");
 
-                // Step1 : Check null
+                // Step1 : Check null User Click Cancel button
                 if (input == null) {
                     return null;
-                    //break;
                 }
 
                 // Step2 : Check Entered Input/Option is NOT empty
@@ -91,29 +92,14 @@ public class Main {
                             "Input cannot be empty! You have to enter plant name!");
                     continue;
                 }
-//                else{
-//                    JOptionPane.showMessageDialog(null, "Plant not found");
-//                }
 
                 // Step 3: Check if input is symbol or number
-
-                if (input.matches("[^\\p{L}]+")){
+                if (!input.matches("[\\p{L} \\-]+")){
                     JOptionPane.showMessageDialog(null,
                             "You cannot enter Symbol or Number!");
                     continue;
                 }
 
-                // Step 4: Entered Input/Option is correct
-//                if ((input.equalsIgnoreCase("Laura"))
-//                        || (input.equalsIgnoreCase("Igge"))
-//                        || (input.equalsIgnoreCase("Meatloaf"))
-//                        || (input.equalsIgnoreCase("Olof")))
-//                {
-//                    return input;
-//                }
-//                else{
-//                    JOptionPane.showMessageDialog(null, "Plant not found");
-//                }
                 return input;
 
             } catch (Exception e) {
