@@ -1,4 +1,4 @@
-public enum LiquidType {
+public enum LiquidType {                                              //Skapade en enum LiqiuidType
 
     TAP_WATER ("tap water"),
     MINERAL_WATER ("mineral water"),

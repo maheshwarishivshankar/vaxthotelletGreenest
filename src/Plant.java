@@ -1,4 +1,5 @@
-public abstract class Plant implements LiquidRequirement{            //abstract class
+public abstract class Plant implements LiquidRequirement{            //Plant är abstract class och implemented
+                                                                    // LiquidRequirement Interface
 
     private  String name ;               //Encapsulation
     private  double hight;              //Encapsulation

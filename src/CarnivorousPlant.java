@@ -1,4 +1,5 @@
-public class CarnivorousPlant extends Plant{                //arv
+public class CarnivorousPlant extends Plant{                //CarnivorousPlant inherits from Plant
+
 
 
     private static final double BASEAMOUNT = 0.1;
